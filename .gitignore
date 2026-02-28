@@ -1,0 +1,15 @@
+# Credentials — never commit these
+credentials.enc
+credentials.json
+vault_key.enc
+config.json
+piv_public_key.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# macOS
+.DS_Store

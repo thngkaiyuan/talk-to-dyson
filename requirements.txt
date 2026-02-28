@@ -1,0 +1,4 @@
+anthropic
+cryptography
+libdyson-neon
+yubikey-manager
